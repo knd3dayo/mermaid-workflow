@@ -1,0 +1,8 @@
+python-dotenv
+pydantic
+
+# Microsoft Agent Framework
+agent-framework
+
+# For MCP
+fastmcp

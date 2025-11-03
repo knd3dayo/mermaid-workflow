@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug: uv run workflow_sample.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/mermaid_workflow/samples/sample1.py",
+      "args": [],
+      "console": "integratedTerminal",
+      "justMyCode": false
+    }
+  ]
+}
