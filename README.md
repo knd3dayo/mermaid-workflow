@@ -1,4 +1,4 @@
-# DuckDuckAgoでWeb検索したり、Webページの内容を取得するMCPサーバー
+# MermaidのフローチャートからMicrosoft Agent Frameworkのワークフローを作成/実行するツール
 
 ## 概要
 * DuckDuckAgoでWeb検索したり、Webページの内容を取得するMCPサーバー
